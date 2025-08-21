@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 0c4747e7d28d6154c8de8e002886bc86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3816808573209517247
+    second: priteSheet2_0
+  - first:
+      213: -8891676956289751243
+    second: priteSheet2_1
+  - first:
+      213: 3053024102407676167
+    second: priteSheet2_2
+  - first:
+      213: -4374694123761882681
+    second: priteSheet2_3
+  - first:
+      213: -3310121030077564099
+    second: priteSheet2_4
+  - first:
+      213: -6317768457574638461
+    second: priteSheet2_5
+  - first:
+      213: 2725334925154951740
+    second: priteSheet2_6
+  - first:
+      213: 5619444954119667269
+    second: priteSheet2_7
+  - first:
+      213: -5630455403580327759
+    second: priteSheet2_8
+  - first:
+      213: -8993457835585339740
+    second: priteSheet2_9
+  - first:
+      213: 4724224907719367969
+    second: priteSheet2_10
+  - first:
+      213: -6212937238656271456
+    second: priteSheet2_11
+  - first:
+      213: -5295947651831607363
+    second: priteSheet2_12
+  - first:
+      213: -7359304809127418299
+    second: priteSheet2_13
+  - first:
+      213: -8540004573456556564
+    second: priteSheet2_14
+  - first:
+      213: -4091095688812997940
+    second: priteSheet2_15
+  - first:
+      213: 2808277903423975637
+    second: priteSheet2_16
+  - first:
+      213: -539957190946139393
+    second: priteSheet2_17
+  - first:
+      213: -94015844689482877
+    second: priteSheet2_18
+  - first:
+      213: 7630540190160105213
+    second: priteSheet2_19
+  - first:
+      213: -2205461097874875994
+    second: priteSheet2_20
+  - first:
+      213: 4371086272196720202
+    second: priteSheet2_21
+  - first:
+      213: 1022471957904874117
+    second: priteSheet2_22
+  - first:
+      213: -3411870344203040711
+    second: priteSheet2_23
+  - first:
+      213: 2486639476822982158
+    second: priteSheet2_24
+  - first:
+      213: 8720870385218330772
+    second: priteSheet2_25
+  - first:
+      213: -431120019792225059
+    second: priteSheet2_26
+  - first:
+      213: 2711584039231715819
+    second: priteSheet2_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: priteSheet2_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 3326
+        width: 513
+        height: 873
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d06e7c7e72c77a44a5eb93eca4f76a3
+      internalID: -1343643791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_1
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 3326
+        width: 516
+        height: 872
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc65ad86b19e045449d261e200f6d61c
+      internalID: 2073472956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_2
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 3326
+        width: 518
+        height: 871
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c633a5621e3ad844f9620a3c5f699581
+      internalID: 779497563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_3
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 3326
+        width: 519
+        height: 869
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9d5648ce7203541810de4d090146f9
+      internalID: 1723156777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_4
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 3334
+        width: 521
+        height: 866
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991018d63feb1a54ebb4c839fbfadb27
+      internalID: -1522046913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_5
+      rect:
+        serializedVersion: 2
+        x: 3052
+        y: 3326
+        width: 523
+        height: 865
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db1cc3a26613e3748ac2abdbe71a74b6
+      internalID: -1289074335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_6
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 3336
+        width: 525
+        height: 863
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d77e6ec45826aa498265ce33d24fe62
+      internalID: 1498012511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 2251
+        width: 528
+        height: 862
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab1de0e2cdcd99f4a99cfc7144819367
+      internalID: -2126605160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_8
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 2251
+        width: 531
+        height: 860
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a4ba17cbd71c924fb3000064e8586b6
+      internalID: -2026005934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_9
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 2251
+        width: 533
+        height: 859
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f851a509c70ec2c4e979e792b37de117
+      internalID: 1425020530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_10
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 2255
+        width: 533
+        height: 858
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c8666713ce2a584cb19ab1f29de8507
+      internalID: -828202087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_11
+      rect:
+        serializedVersion: 2
+        x: 2445
+        y: 2251
+        width: 536
+        height: 856
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90fccfbc7dffec4eb5fb4abd234c63e
+      internalID: 1562599390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_12
+      rect:
+        serializedVersion: 2
+        x: 3052
+        y: 2251
+        width: 540
+        height: 854
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a029fea8a06c8429a34462042f9ff2
+      internalID: 1867263148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_13
+      rect:
+        serializedVersion: 2
+        x: 3649
+        y: 2251
+        width: 541
+        height: 853
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20861d3619c115a4986e22670886da7c
+      internalID: 1295168974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1177
+        width: 543
+        height: 851
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34aef1508326c664fa43425466a171db
+      internalID: 1841878570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1179
+        width: 539
+        height: 854
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605404319b99616478a9790c8cfe2111
+      internalID: -799982892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_16
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1179
+        width: 536
+        height: 857
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056062a1f24d90e41996e9d83a6948e2
+      internalID: 89848857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_17
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1178
+        width: 533
+        height: 858
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e1f5891054d204faed87b37fb2f136
+      internalID: -380615912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_18
+      rect:
+        serializedVersion: 2
+        x: 2448
+        y: 1179
+        width: 531
+        height: 861
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dad8a573715fb3a4aacc012eff0449af
+      internalID: 1256120451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_19
+      rect:
+        serializedVersion: 2
+        x: 3053
+        y: 1179
+        width: 528
+        height: 862
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efea37386824753498e9254aee0e8e93
+      internalID: -757139141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_20
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 1179
+        width: 525
+        height: 863
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: debbc639516c2e140817d30e32caba8d
+      internalID: -255876257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 104
+        width: 524
+        height: 865
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db372b16dd006bd4fae8a98cf6de8f26
+      internalID: 935760752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_22
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 102
+        width: 520
+        height: 867
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da6d49ac8de12f4e986a12504f99553
+      internalID: -774860113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_23
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 104
+        width: 519
+        height: 867
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5913d66a7a6e2345908b9513d222de1
+      internalID: -1721317732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_24
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 104
+        width: 517
+        height: 869
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98c7e712bec0834f9c3d69fdf2bb67d
+      internalID: -1608645106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_25
+      rect:
+        serializedVersion: 2
+        x: 2456
+        y: 104
+        width: 514
+        height: 871
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e1bff54b6a62a448538067471cf33a
+      internalID: 517346236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_26
+      rect:
+        serializedVersion: 2
+        x: 3061
+        y: 104
+        width: 514
+        height: 871
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e294997a906b2f546bbd07892ef58205
+      internalID: 1442334403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: priteSheet2_27
+      rect:
+        serializedVersion: 2
+        x: 3664
+        y: 104
+        width: 514
+        height: 871
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 665930e6b0890e849ae6e28c7452e862
+      internalID: -513589905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 89048d2eca25b84459a1322151236ecd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      priteSheet2_0: -1343643791
+      priteSheet2_1: 2073472956
+      priteSheet2_10: -828202087
+      priteSheet2_11: 1562599390
+      priteSheet2_12: 1867263148
+      priteSheet2_13: 1295168974
+      priteSheet2_14: 1841878570
+      priteSheet2_15: -799982892
+      priteSheet2_16: 89848857
+      priteSheet2_17: -380615912
+      priteSheet2_18: 1256120451
+      priteSheet2_19: -757139141
+      priteSheet2_2: 779497563
+      priteSheet2_20: -255876257
+      priteSheet2_21: 935760752
+      priteSheet2_22: -774860113
+      priteSheet2_23: -1721317732
+      priteSheet2_24: -1608645106
+      priteSheet2_25: 517346236
+      priteSheet2_26: 1442334403
+      priteSheet2_27: -513589905
+      priteSheet2_3: 1723156777
+      priteSheet2_4: -1522046913
+      priteSheet2_5: -1289074335
+      priteSheet2_6: 1498012511
+      priteSheet2_7: -2126605160
+      priteSheet2_8: -2026005934
+      priteSheet2_9: 1425020530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
